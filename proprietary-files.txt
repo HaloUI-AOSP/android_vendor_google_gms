@@ -9,6 +9,7 @@
 -product/app/talkback/talkback.apk;PRESIGNED;NODEXPO
 +product/app/TrichromeLibrary/TrichromeLibrary.apk.gz:product/app/TrichromeLibrary64/TrichromeLibrary64.apk;PRESIGNED;NODEXPO
 +product/app/WebViewGoogle/WebViewGoogle.apk.gz:product/app/WebViewGoogle/WebViewGoogle.apk;OVERRIDES=webview,TrichromeWebView;PRESIGNED;NODEXPO
+product/etc/default-permissions/default-permissions_com.google.android.deskclock.xml|9c10f7c7ada3bded832451115a9fbe43ae1ed601
 product/etc/permissions/com.google.android.dialer.support.xml
 product/etc/preferred-apps/google.xml
 product/etc/security/fsverity/gms_fsverity_cert.der
