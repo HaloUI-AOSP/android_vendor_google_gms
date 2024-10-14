@@ -1,6 +1,5 @@
 -product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk;OVERRIDES=Calendar;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
-product/app/Chrome/Chrome.apk.gz
--product/app/Chrome-Stub/Chrome-Stub.apk;OVERRIDES=Browser,Browser2,Jelly,TrichromeLibrary,TrichromeChrome;PRESIGNED;NODEXPO
+product/app/Chrome/Chrome.apk;OVERRIDES=Browser,Browser2,Jelly,TrichromeLibrary,TrichromeChrome;PRESIGNED;NODEXPO
 -product/app/PrebuiltDeskClockGoogle_76004981/PrebuiltDeskClockGoogle_76004981.apk:product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk;OVERRIDES=DeskClock;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 -product/app/PrebuiltGmail/PrebuiltGmail.apk;OVERRIDES=Email;PRESIGNED;NODEXPO
 -product/app/GoogleContacts/GoogleContacts.apk;OVERRIDES=Contacts;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
@@ -8,10 +7,8 @@ product/app/Chrome/Chrome.apk.gz
 -product/app/LocationHistoryPrebuilt/LocationHistoryPrebuilt.apk;PRESIGNED
 -product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk;OVERRIDES=LatinIME;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
 -product/app/Photos/Photos.apk;OVERRIDES=Gallery2,SnapdragonGallery,Glimpse;PRESIGNED;NODEXPO
-product/app/TrichromeLibrary/TrichromeLibrary.apk.gz
--product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk;PRESIGNED;NODEXPO
-product/app/WebViewGoogle/WebViewGoogle.apk.gz
--product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk;OVERRIDES=webview,TrichromeWebView;PRESIGNED;NODEXPO
+product/app/TrichromeLibrary/TrichromeLibrary.apk;PRESIGNED;NODEXPO
+product/app/WebViewGoogle/WebViewGoogle.apk;OVERRIDES=webview,TrichromeWebView;PRESIGNED;NODEXPO
 product/etc/permissions/com.google.android.dialer.support.xml
 product/etc/preferred-apps/google.xml
 product/etc/security/fsverity/gms_fsverity_cert.der

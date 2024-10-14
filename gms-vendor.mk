@@ -6,9 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/google/gms
 
 PRODUCT_COPY_FILES += \
-    vendor/google/gms/proprietary/product/app/Chrome/Chrome.apk.gz:$(TARGET_COPY_OUT_PRODUCT)/app/Chrome/Chrome.apk.gz \
-    vendor/google/gms/proprietary/product/app/TrichromeLibrary/TrichromeLibrary.apk.gz:$(TARGET_COPY_OUT_PRODUCT)/app/TrichromeLibrary/TrichromeLibrary.apk.gz \
-    vendor/google/gms/proprietary/product/app/WebViewGoogle/WebViewGoogle.apk.gz:$(TARGET_COPY_OUT_PRODUCT)/app/WebViewGoogle/WebViewGoogle.apk.gz \
     vendor/google/gms/proprietary/product/etc/permissions/com.google.android.dialer.support.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.android.dialer.support.xml \
     vendor/google/gms/proprietary/product/etc/preferred-apps/google.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/preferred-apps/google.xml \
     vendor/google/gms/proprietary/product/etc/security/fsverity/gms_fsverity_cert.der:$(TARGET_COPY_OUT_PRODUCT)/etc/security/fsverity/gms_fsverity_cert.der \
@@ -57,7 +54,7 @@ PRODUCT_PACKAGES += \
     GooglePrintRecommendationService \
     TagGoogle \
     CalendarGooglePrebuilt \
-    Chrome-Stub \
+    Chrome \
     GoogleContacts \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
@@ -65,8 +62,8 @@ PRODUCT_PACKAGES += \
     Photos \
     PrebuiltDeskClockGoogle \
     PrebuiltGmail \
-    TrichromeLibrary-Stub \
-    WebViewGoogle-Stub \
+    TrichromeLibrary \
+    WebViewGoogle \
     ConfigUpdater \
     GoogleDialer \
     GoogleOneTimeInitializer \

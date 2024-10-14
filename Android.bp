@@ -47,9 +47,9 @@ android_app_import {
 }
 
 android_app_import {
-	name: "Chrome-Stub",
+	name: "Chrome",
 	owner: "google",
-	apk: "proprietary/product/app/Chrome-Stub/Chrome-Stub.apk",
+	apk: "proprietary/product/app/Chrome/Chrome.apk",
 	overrides: ["Browser", "Browser2", "Jelly", "TrichromeLibrary", "TrichromeChrome"],
 	preprocessed: true,
 	presigned: true,
@@ -138,9 +138,9 @@ android_app_import {
 }
 
 android_app_import {
-	name: "TrichromeLibrary-Stub",
+	name: "TrichromeLibrary",
 	owner: "google",
-	apk: "proprietary/product/app/TrichromeLibrary-Stub/TrichromeLibrary-Stub.apk",
+	apk: "proprietary/product/app/TrichromeLibrary/TrichromeLibrary.apk",
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
@@ -150,9 +150,9 @@ android_app_import {
 }
 
 android_app_import {
-	name: "WebViewGoogle-Stub",
+	name: "WebViewGoogle",
 	owner: "google",
-	apk: "proprietary/product/app/WebViewGoogle-Stub/WebViewGoogle-Stub.apk",
+	apk: "proprietary/product/app/WebViewGoogle/WebViewGoogle.apk",
 	overrides: ["webview", "TrichromeWebView"],
 	preprocessed: true,
 	presigned: true,
