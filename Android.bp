@@ -138,9 +138,9 @@ android_app_import {
 }
 
 android_app_import {
-	name: "TrichromeLibrary",
+	name: "TrichromeLibrary64",
 	owner: "google",
-	apk: "proprietary/product/app/TrichromeLibrary/TrichromeLibrary.apk",
+	apk: "proprietary/product/app/TrichromeLibrary64/TrichromeLibrary64.apk",
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {

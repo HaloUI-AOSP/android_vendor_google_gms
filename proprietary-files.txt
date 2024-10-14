@@ -7,7 +7,7 @@ product/app/Chrome/Chrome.apk;OVERRIDES=Browser,Browser2,Jelly,TrichromeLibrary,
 -product/app/LocationHistoryPrebuilt/LocationHistoryPrebuilt.apk;PRESIGNED
 -product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk;OVERRIDES=LatinIME;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
 -product/app/Photos/Photos.apk;OVERRIDES=Gallery2,SnapdragonGallery,Glimpse;PRESIGNED;NODEXPO
-product/app/TrichromeLibrary/TrichromeLibrary.apk;PRESIGNED;NODEXPO
+product/app/TrichromeLibrary64/TrichromeLibrary64.apk;PRESIGNED;NODEXPO
 product/app/WebViewGoogle/WebViewGoogle.apk;OVERRIDES=webview,TrichromeWebView;PRESIGNED;NODEXPO
 product/etc/permissions/com.google.android.dialer.support.xml
 product/etc/preferred-apps/google.xml

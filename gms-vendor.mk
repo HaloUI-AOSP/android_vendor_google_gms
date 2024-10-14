@@ -62,7 +62,7 @@ PRODUCT_PACKAGES += \
     Photos \
     PrebuiltDeskClockGoogle \
     PrebuiltGmail \
-    TrichromeLibrary \
+    TrichromeLibrary64 \
     WebViewGoogle \
     ConfigUpdater \
     GoogleDialer \
