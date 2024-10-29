@@ -104,7 +104,7 @@ android_app_import {
 	name: "Photos",
 	owner: "google",
 	apk: "proprietary/product/app/Photos/Photos.apk",
-	overrides: ["Gallery2", "SnapdragonGallery", "Glimpse"],
+	overrides: ["SnapdragonGallery"],
 	preprocessed: true,
 	presigned: true,
 	dex_preopt: {
