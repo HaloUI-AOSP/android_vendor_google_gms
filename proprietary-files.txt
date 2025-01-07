@@ -28,7 +28,7 @@ product/etc/sysconfig/preinstalled-packages-product-pixel-2019-and-newer.xml
 -product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk;PRESIGNED;OLIBS=org.apache.http.legacy
 -product/priv-app/Phonesky/Phonesky.apk;PRESIGNED;OLIBS=org.apache.http.legacy,android.ext.adservices,androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/SetupWizardPrebuilt/SetupWizardPrebuilt.apk;OVERRIDES=Provision;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
--product/priv-app/Velvet/Velvet.apk;OVERRIDES=QuickSearchBox;PRESIGNED;OLIBS=wear-sdk,org.apache.http.legacy,androidx.xr.extensions,android.ext.adservices,androidx.window.extensions,androidx.window.sidecar
+-product/priv-app/Velvet/Velvet.apk;OVERRIDES=QuickSearchBox;PRESIGNED;OLIBS=wear-sdk,org.apache.http.legacy,com.google.android.appfunctions.sidecar,androidx.xr.extensions,android.ext.adservices,androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/WellbeingPrebuilt/WellbeingPrebuilt.apk;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 product/usr/share/ime/google/d3_lms/ko_2018030706.zip
 product/usr/share/ime/google/d3_lms/mozc.data

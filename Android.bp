@@ -284,7 +284,7 @@ android_app_import {
 	overrides: ["QuickSearchBox"],
 	preprocessed: true,
 	presigned: true,
-	optional_uses_libs: ["wear-sdk", "org.apache.http.legacy", "androidx.xr.extensions", "android.ext.adservices", "androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["wear-sdk", "org.apache.http.legacy", "com.google.android.appfunctions.sidecar", "androidx.xr.extensions", "android.ext.adservices", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
 	product_specific: true,
 }
