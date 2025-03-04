@@ -60,7 +60,6 @@ PRODUCT_PACKAGES += \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
     Photos \
-    PrebuiltDeskClockGoogle \
     PrebuiltGmail \
     TrichromeLibrary64 \
     WebViewGoogle \
@@ -71,6 +70,7 @@ PRODUCT_PACKAGES += \
     PartnerSetupPrebuilt \
     Phonesky \
     PrebuiltBugle \
+    PrebuiltDeskClockGoogle \
     PrebuiltGmsCore \
     AndroidPlatformServices \
     SetupWizardPrebuilt \

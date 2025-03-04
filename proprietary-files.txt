@@ -1,6 +1,5 @@
 -product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk;OVERRIDES=Calendar;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 +product/app/Chrome/Chrome.apk.gz:product/app/Chrome/Chrome.apk;OVERRIDES=Browser,Browser2,Jelly,TrichromeLibrary,TrichromeChrome;PRESIGNED;NODEXPO
--product/app/PrebuiltDeskClockGoogle_76004981/PrebuiltDeskClockGoogle_76004981.apk:product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk;OVERRIDES=DeskClock;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 -product/app/PrebuiltGmail/PrebuiltGmail.apk;OVERRIDES=Email;PRESIGNED;NODEXPO
 -product/app/GoogleContacts/GoogleContacts.apk;OVERRIDES=Contacts;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 -product/app/GoogleTTS/GoogleTTS.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
@@ -20,11 +19,12 @@ product/etc/sysconfig/preinstalled-packages-product-pixel-2019-and-newer.xml
 -product/framework/com.google.android.dialer.support.jar
 -product/priv-app/ConfigUpdater/ConfigUpdater.apk;PRESIGNED
 -product/priv-app/PrebuiltBugle/PrebuiltBugle.apk;OVERRIDES=Mms,messaging;PRESIGNED;OLIBS=org.apache.http.legacy,android.telephony.satellite,androidx.window.extensions,androidx.window.sidecar
--product/priv-app/PrebuiltGmsCore/m/independent/AndroidPlatformServices.apk;PRESIGNED
+-product/priv-app/PrebuiltDeskClockGoogle_*/PrebuiltDeskClockGoogle_*.apk:product/priv-app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk;OVERRIDES=DeskClock;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
+-product/priv-app/PrebuiltGmsCore/m/independent/AndroidPlatformServices/AndroidPlatformServices.apk;PRESIGNED
 -product/priv-app/PrebuiltGmsCore/PrebuiltGmsCoreVic.apk:product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk;PRESIGNED;NODEXPO
 -product/priv-app/GoogleDialer/GoogleDialer.apk;OVERRIDES=Dialer;PRESIGNED;NODEXPO
 -product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk;OVERRIDES=OneTimeInitializer;PRESIGNED
--product/priv-app/GoogleRestorePrebuilt-v526684/GoogleRestorePrebuilt-v526684.apk:product/priv-app/GoogleRestorePrebuilt/GoogleRestorePrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
+-product/priv-app/GoogleRestorePrebuilt-*/GoogleRestorePrebuilt-*.apk:product/priv-app/GoogleRestorePrebuilt/GoogleRestorePrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk;PRESIGNED;OLIBS=org.apache.http.legacy
 -product/priv-app/Phonesky/Phonesky.apk;PRESIGNED;OLIBS=org.apache.http.legacy,android.ext.adservices,androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/SetupWizardPrebuilt/SetupWizardPrebuilt.apk;OVERRIDES=Provision;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
