@@ -6,6 +6,7 @@
 -product/app/LocationHistoryPrebuilt/LocationHistoryPrebuilt.apk;PRESIGNED
 -product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk;OVERRIDES=LatinIME;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
 -product/app/Photos/Photos.apk;OVERRIDES=SnapdragonGallery;PRESIGNED;NODEXPO
+-product/app/talkback/talkback.apk;PRESIGNED;NODEXPO
 +product/app/TrichromeLibrary/TrichromeLibrary.apk.gz:product/app/TrichromeLibrary64/TrichromeLibrary64.apk;PRESIGNED;NODEXPO
 +product/app/WebViewGoogle/WebViewGoogle.apk.gz:product/app/WebViewGoogle/WebViewGoogle.apk;OVERRIDES=webview,TrichromeWebView;PRESIGNED;NODEXPO
 product/etc/permissions/com.google.android.dialer.support.xml

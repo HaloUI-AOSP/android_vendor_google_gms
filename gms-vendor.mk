@@ -63,6 +63,7 @@ PRODUCT_PACKAGES += \
     PrebuiltGmail \
     TrichromeLibrary64 \
     WebViewGoogle \
+    talkback \
     ConfigUpdater \
     GoogleDialer \
     GoogleOneTimeInitializer \
