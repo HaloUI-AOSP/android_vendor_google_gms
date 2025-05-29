@@ -228,6 +228,9 @@ android_app_import {
 	presigned: true,
 	optional_uses_libs: ["org.apache.http.legacy", "android.ext.adservices", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
+	dex_preopt: {
+		enabled: false,
+	},
 	product_specific: true,
 }
 
@@ -240,6 +243,9 @@ android_app_import {
 	presigned: true,
 	optional_uses_libs: ["org.apache.http.legacy", "android.telephony.satellite", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
+	dex_preopt: {
+		enabled: false,
+	},
 	product_specific: true,
 }
 
@@ -299,6 +305,9 @@ android_app_import {
 	presigned: true,
 	optional_uses_libs: ["wear-sdk", "org.apache.http.legacy", "com.google.android.appfunctions.sidecar", "androidx.xr.extensions", "android.ext.adservices", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
+	dex_preopt: {
+		enabled: false,
+	},
 	product_specific: true,
 }
 
