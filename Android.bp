@@ -224,13 +224,13 @@ android_app_import {
 	name: "Phonesky",
 	owner: "google",
 	apk: "proprietary/product/priv-app/Phonesky/Phonesky.apk",
+	dex_preopt: {
+		enabled: false,
+	},
 	preprocessed: true,
 	presigned: true,
 	optional_uses_libs: ["org.apache.http.legacy", "android.ext.adservices", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
-	dex_preopt: {
-		enabled: false,
-	},
 	product_specific: true,
 }
 
@@ -238,14 +238,14 @@ android_app_import {
 	name: "PrebuiltBugle",
 	owner: "google",
 	apk: "proprietary/product/priv-app/PrebuiltBugle/PrebuiltBugle.apk",
+	dex_preopt: {
+		enabled: false,
+	},
 	overrides: ["Mms", "messaging"],
 	preprocessed: true,
 	presigned: true,
 	optional_uses_libs: ["org.apache.http.legacy", "android.telephony.satellite", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
-	dex_preopt: {
-		enabled: false,
-	},
 	product_specific: true,
 }
 
@@ -300,14 +300,14 @@ android_app_import {
 	name: "Velvet",
 	owner: "google",
 	apk: "proprietary/product/priv-app/Velvet/Velvet.apk",
+	dex_preopt: {
+		enabled: false,
+	},
 	overrides: ["QuickSearchBox"],
 	preprocessed: true,
 	presigned: true,
 	optional_uses_libs: ["wear-sdk", "org.apache.http.legacy", "com.google.android.appfunctions.sidecar", "androidx.xr.extensions", "android.ext.adservices", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
-	dex_preopt: {
-		enabled: false,
-	},
 	product_specific: true,
 }
 

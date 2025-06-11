@@ -22,7 +22,7 @@ product/etc/sysconfig/preinstalled-packages-product-pixel-2019-and-newer.xml
 -product/priv-app/PrebuiltBugle/PrebuiltBugle.apk;NODEXPO;OVERRIDES=Mms,messaging;PRESIGNED;OLIBS=org.apache.http.legacy,android.telephony.satellite,androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/PrebuiltDeskClockGoogle_*/PrebuiltDeskClockGoogle_*.apk:product/priv-app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk;OVERRIDES=DeskClock;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/PrebuiltGmsCore/m/independent/AndroidPlatformServices/AndroidPlatformServices.apk;PRESIGNED
--product/priv-app/PrebuiltGmsCore/PrebuiltGmsCoreVic.apk:product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk;PRESIGNED;NODEXPO
+-product/priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk:product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk;PRESIGNED;NODEXPO
 -product/priv-app/GoogleDialer/GoogleDialer.apk;OVERRIDES=Dialer;PRESIGNED;NODEXPO
 -product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk;OVERRIDES=OneTimeInitializer;PRESIGNED
 -product/priv-app/GoogleRestorePrebuilt-*/GoogleRestorePrebuilt-*.apk:product/priv-app/GoogleRestorePrebuilt/GoogleRestorePrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
