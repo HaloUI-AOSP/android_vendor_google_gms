@@ -9,7 +9,6 @@ $(call inherit-product, vendor/google/gms/gms-vendor.mk)
 
 # Overlays
 PRODUCT_PACKAGES += \
-    GmsCarrierConfigOverlay \
     GmsConfigOverlayCommon \
     GmsConfigOverlayComms \
     GmsConfigOverlayGeotz \
