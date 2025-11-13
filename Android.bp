@@ -317,7 +317,7 @@ android_app_import {
 	apk: "proprietary/product/priv-app/WellbeingPrebuilt/WellbeingPrebuilt.apk",
 	preprocessed: true,
 	presigned: true,
-	optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["org.apache.http.legacy", "com.android.extensions.appfunctions", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
 	product_specific: true,
 }

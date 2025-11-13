@@ -29,9 +29,9 @@ product/etc/sysconfig/preinstalled-packages-product-pixel-2019-and-newer.xml
 -product/priv-app/GoogleRestorePrebuilt-*/GoogleRestorePrebuilt-*.apk:product/priv-app/GoogleRestorePrebuilt/GoogleRestorePrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk;PRESIGNED;OLIBS=org.apache.http.legacy
 -product/priv-app/Phonesky/Phonesky.apk;NODEXPO;PRESIGNED;OLIBS=org.apache.http.legacy,android.ext.adservices,androidx.window.extensions,androidx.window.sidecar
--product/priv-app/SetupWizardPrebuilt/SetupWizardPrebuilt.apk;OVERRIDES=Provision;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
+-product/priv-app/SetupWizardPrebuilt_v*/SetupWizardPrebuilt_v*.apk:product/priv-app/SetupWizardPrebuilt/SetupWizardPrebuilt.apk;OVERRIDES=Provision;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 -product/priv-app/Velvet/Velvet.apk;NODEXPO;OVERRIDES=QuickSearchBox;PRESIGNED;OLIBS=wear-sdk,org.apache.http.legacy,com.google.android.appfunctions.sidecar,androidx.xr.extensions,android.ext.adservices,androidx.window.extensions,androidx.window.sidecar
--product/priv-app/WellbeingPrebuilt/WellbeingPrebuilt.apk;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
+-product/priv-app/WellbeingPrebuilt/WellbeingPrebuilt.apk;PRESIGNED;OLIBS=org.apache.http.legacy,com.android.extensions.appfunctions,androidx.window.extensions,androidx.window.sidecar
 product/usr/share/ime/google/d3_lms/ko_2018030706.zip
 product/usr/share/ime/google/d3_lms/mozc.data
 product/usr/share/ime/google/d3_lms/zh_CN_2018030706.zip
@@ -66,7 +66,7 @@ product/usr/srec/en-US/SODA_punctuation_model.tflite
 product/usr/srec/en-US/voice_match/MARBLE_speakerid.tflite
 -system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk;PRESIGNED;OLIBS=org.apache.http.legacy
 -system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
--system_ext/priv-app/SetupWizardPixelPrebuilt/SetupWizardPixelPrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
+-system_ext/priv-app/SetupWizardPixelPrebuilt_v*/SetupWizardPixelPrebuilt_v*.apk:system_ext/priv-app/SetupWizardPixelPrebuilt/SetupWizardPixelPrebuilt.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar
 -system/app/GoogleExtShared/GoogleExtShared.apk;OVERRIDES=ExtShared;PRESIGNED
 -system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk;OVERRIDES=PrintRecommendationService;PRESIGNED
 system/etc/permissions/privapp-permissions-google.xml
