@@ -22,6 +22,7 @@ PRODUCT_PACKAGES += \
     GmsTelecommOverlay \
     GmsTelephonyOverlay \
     PixelSetupWizardOverlay \
+    PixelSetupWizardOverlayExpressive \
     PixelSetupWizardStringsOverlay
 
 # Packages
@@ -35,6 +36,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.feature.baseline_setupwizard_enabled=true \
     setupwizard.feature.show_pai_screen_in_main_flow.carrier1839=false \
     setupwizard.feature.skip_button_use_mobile_data.carrier1839=true \
+    setupwizard.feature.enable_gil=true \
     setupwizard.feature.show_pixel_tos=true \
     setupwizard.feature.show_support_link_in_deferred_setup=false \
     setupwizard.feature.enable_wifi_tracker=true \
