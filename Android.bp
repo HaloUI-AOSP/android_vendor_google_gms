@@ -256,7 +256,7 @@ android_app_import {
 	overrides: ["DeskClock"],
 	preprocessed: true,
 	presigned: true,
-	optional_uses_libs: ["org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
+	optional_uses_libs: ["wear-sdk", "org.apache.http.legacy", "androidx.window.extensions", "androidx.window.sidecar"],
 	privileged: true,
 	product_specific: true,
 }
