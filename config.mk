@@ -48,6 +48,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.feature.is_suw_onboarding_contract_enabled=true \
     setupwizard.feature.joined_up_loading=true \
     setupwizard.feature.locale_agnostic_enabled=true \
+    setupwizard.theme=glif_expressive \
     setupwizard.feature.show_pixel_tos=true \
     setupwizard.feature.show_support_link_in_deferred_setup=false \
     setupwizard.feature.enable_wifi_tracker=true \
