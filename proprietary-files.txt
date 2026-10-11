@@ -1,5 +1,4 @@
 -product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk;OVERRIDES=Calendar;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
-+product/app/Chrome/Chrome.apk.gz:product/app/Chrome/Chrome.apk;OVERRIDES=Browser,Browser2,Jelly,TrichromeLibrary,TrichromeChrome;PRESIGNED;NODEXPO
 -product/app/PrebuiltGmail/PrebuiltGmail.apk;OVERRIDES=Email;PRESIGNED;NODEXPO
 -product/app/GoogleContacts/GoogleContacts.apk;OVERRIDES=Contacts;PRESIGNED;OLIBS=org.apache.http.legacy,androidx.window.extensions,androidx.window.sidecar
 -product/app/GoogleTTS/GoogleTTS.apk;PRESIGNED;OLIBS=androidx.window.extensions,androidx.window.sidecar

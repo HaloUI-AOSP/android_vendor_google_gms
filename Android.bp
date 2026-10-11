@@ -47,19 +47,6 @@ android_app_import {
 }
 
 android_app_import {
-	name: "Chrome",
-	owner: "google",
-	apk: "proprietary/product/app/Chrome/Chrome.apk",
-	overrides: ["Browser", "Browser2", "Jelly", "TrichromeLibrary", "TrichromeChrome"],
-	preprocessed: true,
-	presigned: true,
-	dex_preopt: {
-		enabled: false,
-	},
-	product_specific: true,
-}
-
-android_app_import {
 	name: "GoogleContacts",
 	owner: "google",
 	apk: "proprietary/product/app/GoogleContacts/GoogleContacts.apk",

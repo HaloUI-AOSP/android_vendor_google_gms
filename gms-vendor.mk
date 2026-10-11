@@ -55,7 +55,6 @@ PRODUCT_PACKAGES += \
     GooglePrintRecommendationService \
     TagGoogle \
     CalendarGooglePrebuilt \
-    Chrome \
     GoogleContacts \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
